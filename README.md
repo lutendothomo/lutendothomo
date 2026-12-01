@@ -1,4 +1,4 @@
-<h1 align="center">Hey hey, I'm Lutendo 👋</h1>
+<h1 align="center">Hi, I'm Lutendo 👋</h1>
 
 <p align="center">
   <b>Final-year Software Development Student · Java &amp; Python · Secure, tested, cloud-deployed code</b><br>
@@ -7,16 +7,32 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lutendo-faithful-thomo"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:YOUR_EMAIL_HERE"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:lutendothomo@gmail.com"><img src="https://img.shields.io/badge/Email-lutendothomo@gmail.com-D14836?logo=gmail&logoColor=white" alt="Email"></a>
 </p>
+
+<p align="center">📧 lutendothomo@gmail.com</p>
 
 ---
 
 ## About me
 
+<table>
+<tr>
+<td valign="top">
+
 Final-year software development student at **WeThinkCode_** (NQF 6 Occupational Certificate, graduating Feb 2027). I build backend systems in **Java** and **Python**, and I care about shipping them properly: tested, automated, and secure before they go live.
 
 I also hold a **BSc from Rhodes University** and worked as a research assistant analysing aquatic-ecology data in R, so I'm used to working carefully with data and explaining results clearly.
+
+</td>
+<td align="center" width="300">
+
+<!-- Keep your existing binary 0/1 portrait here. Change the file name below to match the SVG in your profile repo. -->
+<img src="binary-portrait.svg" width="300" alt="Binary (0/1) portrait of Lutendo">
+
+</td>
+</tr>
+</table>
 
 ---
 

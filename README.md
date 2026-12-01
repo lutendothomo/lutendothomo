@@ -1,91 +1,105 @@
-<div align="center">
+<h1 align="center">Hey hey, I'm Lutendo 👋</h1>
 
-# <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" alt="✨" width="40" height="40" /> Hi, I'm Lutendo Faithful Thomo <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/2728/512.gif" alt="✨" width="40" height="40" />
+<p align="center">
+  <b>Final-year Software Development Student · Java &amp; Python · Secure, tested, cloud-deployed code</b><br>
+  Gauteng, South Africa · Looking for my first role: internship, graduate programme or junior developer · SA or remote
+</p>
 
-### Software Development Student · Secure Backend & DevSecOps
+<p align="center">
+  <a href="https://www.linkedin.com/in/lutendo-faithful-thomo"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:YOUR_EMAIL_HERE"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-Final-year [WeThinkCode_](https://www.wethinkcode.co.za/) student who builds software, breaks it on purpose, then secures and deploys it.
-</div>
-
-<table>
-<tr>
-<td width="62%" valign="top">
+---
 
 ## About me
 
-I take a problem, build a working solution, test it, then make it secure and reliable. My strongest work so far sits where **Python backends**, **application security** and **cloud infrastructure** meet.
+Final-year software development student at **WeThinkCode_** (NQF 6 Occupational Certificate, graduating Feb 2027). I build backend systems in **Java** and **Python**, and I care about shipping them properly: tested, automated, and secure before they go live.
 
-I'm looking for a junior role in **software engineering, backend, cloud/DevOps or DevSecOps**, somewhere I can work on real problems and keep learning.
+I also hold a **BSc from Rhodes University** and worked as a research assistant analysing aquatic-ecology data in R, so I'm used to working carefully with data and explaining results clearly.
 
-</td>
-<td width="38%" align="center" valign="top">
+---
 
-<img src="binary-portrait.svg" alt="Binary-code portrait of Lutendo Thomo" width="300" />
+## What I bring
 
-</td>
-</tr>
-</table>
+| What teams ask for in junior roles | Where I've shown it |
+|---|---|
+| Solid Java and OOP | Java projects built at WeThinkCode_ (see Featured projects) |
+| Python backend and SQL | [Flask Vulnerability Lab](https://github.com/lutendothomo/flask-vuln-lab) |
+| REST APIs and relational databases | PostgreSQL / SQLite backed services (flagship project below) |
+| Automated testing (JUnit, pytest) | Security regression tests in the Flask lab |
+| Git and CI/CD | GitHub Actions pipelines: validate → plan → apply |
+| Cloud and containers | AWS via Terraform; Docker |
+| Secure coding | OWASP Top 10 fixes, `tfsec` scanning, STRIDE threat modelling |
+| Agile and clear communication | Agile ways of working, written documentation, PR discussions |
 
 ---
 
 ## Featured projects
 
-### 🔐 Flask Vulnerability Lab
-[![CI](https://github.com/lutendothomo/flask-vuln-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/lutendothomo/flask-vuln-lab/actions)
+| Project | What it shows | Stack |
+|---|---|---|
+| 🔐 [**Flask Vulnerability Lab**](https://github.com/lutendothomo/flask-vuln-lab) | Built a deliberately vulnerable app, found and fixed 8 OWASP-class vulnerabilities, and added automated security regression tests so they stay fixed. | Python, Flask, pytest |
+| ☁️ [**Terraform Flask Deploy**](https://github.com/lutendothomo/terraform-flask-deploy) | Infrastructure as Code on AWS (EC2, S3 remote state) with a GitHub Actions pipeline: validate → plan → apply, plus `tfsec` scanning. | Terraform, AWS, GitHub Actions |
+| ⭐ **Flagship Java API** *(in progress)* | Spring Boot REST API with PostgreSQL, Docker, JUnit/Mockito tests and CI, documented with OpenAPI. | Java, Spring Boot, PostgreSQL, Docker |
 
-**Python · Flask · SQLite · pytest · OWASP**
-
-A booking app built with real security flaws, exploited, then patched one at a time. Each fix is backed by an automated regression test.
-
-* Found, exploited and fixed 8 vulnerabilities: SQL injection (×2), stored XSS, CSRF, plaintext passwords, hardcoded secret, no rate limiting, debug mode on
-* Wrote a pytest suite proving each fix stays fixed
-* Documented the flaw, exploit, impact and fix for every issue, plus a manual dependency CVE check
-
-[View repository →](https://github.com/lutendothomo/flask-vuln-lab)
-
-### ☁️ Terraform Flask Deploy
-
-**Terraform · AWS (EC2, S3, CloudWatch) · GitHub Actions · Flask**
-
-Infrastructure as Code that deploys a Flask app to AWS, with a CI/CD pipeline that validates, plans and applies changes and keeps Terraform state remotely in S3.
-
-* Three-stage GitHub Actions pipeline: `validate` → `plan` (on PRs) → `apply` (on `main`)
-* EC2 instance bootstrapped with a user-data script, security group with restricted SSH, CloudWatch status-check alarm
-* README documents known limitations and the real errors I hit while debugging
-
-> **Status:** deployment troubleshooting is still in progress. The repo documents the infrastructure and CI/CD work, not a finished production deployment.
-
-[View repository →](https://github.com/lutendothomo/terraform-flask-deploy)
-
-
+<!-- When the flagship repo is live, link it in the third row and delete "(in progress)". Add one row for a second Java project once its README is ready. -->
 
 ---
 
-## Skills
+## Open-source contributions
 
-**Used in my projects:** Python · Flask · SQLite · pytest · Terraform · AWS (EC2, S3, CloudWatch, IAM) · GitHub Actions · Git · OWASP Top 10 · secure coding
+<!-- Fill this in as pull requests are opened and merged. One line each: repo, what you fixed, status. -->
 
-**Coursework & learning:** Java (OOP, JUnit) · SQL · REST APIs · Docker · CI/CD · DevSecOps · AI-assisted development and automation
-
----
-
-## Education
-
-**WeThinkCode_**: Software Development Programme (final year). Python, Java, OOP, SQL, REST APIs, testing/TDD, software architecture, cybersecurity and cloud electives, Agile/Scrum.
-
-**Rhodes University**: BSc, Economics, Entomology & Zoology (2019–2022)
-
-**Certificates & training:** Cisco Networking Academy: Introduction to Cybersecurity · TryHackMe: Pre Security path
+| Project | Contribution | Status |
+|---|---|---|
+| _coming soon_ | | |
 
 ---
 
-## Connect
+## Tech stack
 
-* LinkedIn: [Lutendo Faithful Thomo](https://www.linkedin.com/in/lutendo-faithful-thomo)
-* Email: [lutendothomo@gmail.com](mailto:lutendothomo@gmail.com)
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white" alt="Flask">
+  <img src="https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/JUnit-25A162?logo=junit5&logoColor=white" alt="JUnit">
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white" alt="pytest">
+  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white" alt="Terraform">
+  <img src="https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white" alt="AWS">
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white" alt="Git">
+</p>
 
-<div align="center">
+**Practices:** TDD · REST APIs · CI/CD · Agile / SDLC · OWASP Top 10 · Secure coding · DevSecOps · STRIDE threat modelling
 
-**Building · Learning · Securing · Automating**
+---
 
-</div>
+## Currently working on
+
+- ⭐ A production-style Spring Boot REST API (PostgreSQL, Docker, tests, CI)
+- 🌍 Open-source contributions to Java and Python projects
+- ☁️ Cloud engineering and DevOps pipelines
+
+---
+
+## GitHub activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=lutendothomo&hide_border=true&theme=transparent" alt="GitHub streak: total contributions, current streak, longest streak">
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lutendothomo&show_icons=true&hide_border=true&theme=transparent&count_private=true" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lutendothomo&layout=compact&hide_border=true&theme=transparent" alt="Top languages">
+</p>
+
+---
+
+<p align="center"><i>Let's build something secure and useful. Reach out on LinkedIn or by email.</i></p>

@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Final-year Software Development Student · Java &amp; Python · Secure, tested, cloud-deployed code</b><br>
-  Gauteng, South Africa · Looking for my first role: internship, graduate programme or junior developer · SA or remote
+  Gauteng, South Africa 
 </p>
 
 <p align="center">
